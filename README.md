@@ -4,7 +4,7 @@ A collection of machine learning and deep learning projects exploring regression
 
 ## Overview
 
-This repository contains several machine learning projects implemented for COMP 551. The projects investigate both traditional machine learning algorithms and modern deep learning approaches across computer vision, NLP, and tabular data tasks.
+This repository contains four team machine learning projects completed during my undergraduate studies at McGill. They investigate both traditional machine learning algorithms and modern deep learning approaches across computer vision, NLP, and tabular data tasks.
 
 The work emphasizes:
 - model evaluation and benchmarking
@@ -18,7 +18,7 @@ The work emphasizes:
 
 # Projects
 
-## Assignment 1 — Linear & Logistic Regression Analysis
+## 1. Linear & Logistic Regression Analysis (`01-linear-logistic-regression/`)
 
 Implemented and evaluated linear regression and logistic regression models on the Boston Housing and Wine datasets.
 
@@ -38,7 +38,7 @@ Implemented and evaluated linear regression and logistic regression models on th
 
 ---
 
-## Assignment 2 — Neural Network Optimization for Image Classification
+## 2. Neural Network Optimization for Image Classification (`02-neural-network-image-classification/`)
 
 Explored the effects of neural-network architectures, initialization methods, regularization, normalization, and optimizers on Fashion-MNIST and CIFAR-10 image classification tasks.
 
@@ -60,17 +60,15 @@ Explored the effects of neural-network architectures, initialization methods, re
 
 ---
 
-## Assignment 3 — Emotion Classification with Naive Bayes & BERT
+## 3. Emotion Classification with Naive Bayes & BERT (`03-emotion-classification-bert/`)
 
 Built and compared traditional machine learning and transformer-based NLP pipelines for emotion classification on the Emotion dataset.
 
 ### Results
 
-- Fine-tuned BERT achieved:
-  - 92.75% test accuracy
-  - significantly higher accuracy than Naive Bayes
-- Reduced BERT execution time from:
-  - 313s → 162s through fine-tuning optimization
+- BERT reached 92.85% test accuracy, versus 76.25% for the Naive Bayes baseline
+- A lighter fine-tuned BERT variant kept 92.75% accuracy while cutting execution time from 313 s to 162 s
+- Analyzed attention between words and class tokens for correctly and incorrectly classified examples
 - Identified optimal Laplace smoothing and feature-selection configurations for Naive Bayes
 
 ### Tech Stack
@@ -84,7 +82,7 @@ Built and compared traditional machine learning and transformer-based NLP pipeli
 
 ---
 
-## Assignment 4 — Reproducibility Study of Deep Neural Decision Trees (DNDT)
+## 4. Reproducibility Study of Deep Neural Decision Trees (`04-dndt-reproducibility/`)
 
 Conducted a reproducibility analysis of the "Deep Neural Decision Trees" paper by comparing DNDT, traditional decision trees, and neural networks on tabular datasets.
 
@@ -107,7 +105,7 @@ Conducted a reproducibility analysis of the "Deep Neural Decision Trees" paper b
 # Repository Structure
 
 ```text
-Assignment 1/    # Regression and classification analysis
-Assignment 2/    # Neural-network optimization experiments
-Assignment 3/    # NLP emotion classification with BERT
-Assignment 4/    # DNDT reproducibility study
+01-linear-logistic-regression/          # Regression and classification analysis
+02-neural-network-image-classification/ # Neural-network optimization experiments
+03-emotion-classification-bert/         # NLP emotion classification with BERT
+04-dndt-reproducibility/                # DNDT reproducibility study
